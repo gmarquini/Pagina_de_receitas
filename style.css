@@ -1,3 +1,11 @@
+:root {
+   font-family: "Alice", serif;
+  font-weight: 400;
+  font-style: normal;
+  line-height: 150%;
+  color: #573A37;
+}
+
 body {
     background: #66381ead;
     background-image: url(assets/bg-image.png);
@@ -16,4 +24,17 @@ body {
 
 .img {
 
+}
+
+h1 {
+    line-height: 140%;
+    font-size: 40px;
+}
+
+h2 {
+    font-size: 24px;
+}
+
+h1, h2 {
+    color: #291B1A;
 }
